@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>gi7mo.org</title>
+		<link rel="icon" href="data:,">
+		<style>
+			html, body {
+				height: 100%;
+				margin: 0;
+				background-color: #000;
+				overflow: hidden;
+				font-size: 40px;
+			}
+
+			#pos {
+				position: absolute;
+				left: 0;
+				top: 45%;
+				width: 100%;
+				text-align: center;
+				color: #fff;
+			}
+
+			#dot {
+				cursor: pointer;
+				color: #fff;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="pos">
+			<span id="dot">.</span>
+		</div>
+		<script>
+			(function blink() {
+				var dot = document.getElementById('dot');
+				dot.style.color = dot.style.color === 'red' ? '#fff' : 'red';
+
+				var next = Math.random() * Math.min(1000, Math.round(Math.random() * 100 / Math.random()));
+				window.setTimeout(blink, next);
+			})();
+		</script>
+		<!--
+			what are you looking for?
+			here is nothing
+			just a black page with a blinking dot
+
+			in case you have nothing to do:
+			go to the fridge, grab yourself a beer,
+			call all your friends and tell them
+			what an incredible page you've found
+
+			or something else, this is not my problem :-P
+
+			and, yes, i was bored when i wrote these lines!
+		-->
+	</body>
+</html>
